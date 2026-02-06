@@ -1,0 +1,21 @@
+.wp-block-create-block-service-lading-block-section {
+	// Default padding (50), can be overridden via built-in Styles → Dimensions.
+	padding: var(--wp--preset--spacing--50, 50px);
+
+	.section-head {
+		margin-bottom: var(--wp--preset--spacing--40, 24px);
+	}
+
+	.section-body .wp-block-columns {
+		gap: var(--wp--preset--spacing--40, 24px);
+	}
+
+	&.has-columns-2 .section-body .wp-block-columns > .wp-block-column:nth-child(3) {
+		display: none;
+	}
+
+	&.is-style-boxed {
+		border-radius: 12px;
+		overflow: hidden;
+	}
+}
